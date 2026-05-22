@@ -3,11 +3,6 @@ import { Plus } from 'lucide-react';
 
 const ottServices = [
   {
-    name: 'Netflix',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg',
-    color: 'hover:border-red-500'
-  },
-  {
     name: 'Prime Video',
     logo: 'https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg',
     color: 'hover:border-blue-400'
@@ -82,13 +77,6 @@ export default function OTTSection() {
 // import { Plus, Sparkles } from "lucide-react";
 
 // const ottServices = [
-//   {
-//     name: "Netflix",
-//     logo: "https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg",
-//     hover: "group-hover:border-red-500",
-//     glow: "group-hover:shadow-red-500/20",
-//     imgSize: "h-10", // Standard size
-//   },
 //   {
 //     name: "Prime Video",
 //     logo: "https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg",
